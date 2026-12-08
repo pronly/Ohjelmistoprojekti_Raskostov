@@ -87,7 +87,7 @@ Ansaitsit 2 kahvipapua. Papuja yhteensä: 2
 
 ## 4. Videodemo
 
-Video: [LISÄÄ TÄHÄN YOUTUBE-LINKKI]
+Video: https://youtu.be/ocWpm-Ctfjo
 
 ## 5. Tiedostot
 
