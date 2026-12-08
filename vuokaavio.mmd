@@ -1,0 +1,24 @@
+flowchart TD
+    A([Käynnistys]) --> B[Lue menu.json]
+    B --> C{Menu löytyi?}
+    C -- Ei --> Z([Lopetus virheilmoituksella])
+    C -- Kyllä --> D[Luo tyhjä tilaus]
+    D --> E[Näytä päävalikko ja kysy valinta]
+    E --> F{Valinta}
+    F -- 1 --> G[Näytä menu] --> E
+    F -- 2 --> H[Näytä vegaaniset tuotteet] --> E
+    F -- 3 --> I[Valitse tuote ja määrä] --> J[Lisää tilaukseen] --> E
+    F -- 4 --> K[Valitse poistettava tuote] --> L[Poista tilauksesta] --> E
+    F -- 5 --> M[Näytä tilaus ja välisumma] --> E
+    F -- 6 --> N{Tilaus tyhjä?}
+    N -- Kyllä --> E
+    N -- Ei --> O[Laske välisumma ja alennus]
+    O --> P{Papuja yli 20?}
+    P -- Kyllä --> Q[Kysy ilmaisesta juomasta]
+    P -- Ei --> R[Lisää uudet kahvipavut]
+    Q --> R
+    R --> S[Tulosta kuitti]
+    S --> T[Tallenna historia ja pavut JSON-tiedostoon]
+    T --> U[Aloita uusi tilaus] --> E
+    F -- 7 --> V[Näytä tilaushistoria] --> E
+    F -- 0 --> W([Lopetus])

@@ -1,0 +1,18 @@
+{
+  "juomat": [
+    {"nimi": "Pieni kahvi", "hinta": 3.50, "vegaaninen": true},
+    {"nimi": "Americano", "hinta": 3.90, "vegaaninen": true},
+    {"nimi": "Caffe Latte", "hinta": 4.90, "vegaaninen": false},
+    {"nimi": "Caffe Latte kaurajuomalla", "hinta": 5.40, "vegaaninen": true},
+    {"nimi": "Tee", "hinta": 3.90, "vegaaninen": true},
+    {"nimi": "Kaakao", "hinta": 4.20, "vegaaninen": false},
+    {"nimi": "Jäämatcha kaurajuomalla", "hinta": 5.20, "vegaaninen": true}
+  ],
+  "ruoka": [
+    {"nimi": "Voisarvi", "hinta": 3.20, "vegaaninen": false},
+    {"nimi": "Vegaaninen suklaapallo", "hinta": 3.50, "vegaaninen": true},
+    {"nimi": "Juustoleipä", "hinta": 5.50, "vegaaninen": false},
+    {"nimi": "Hummussalaatti", "hinta": 7.90, "vegaaninen": true},
+    {"nimi": "Mustikka-lime-smoothie", "hinta": 5.90, "vegaaninen": true}
+  ]
+}
